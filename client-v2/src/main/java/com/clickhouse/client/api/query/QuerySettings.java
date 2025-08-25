@@ -14,7 +14,10 @@ import java.util.Map;
 import java.util.TimeZone;
 
 /**
- * <p>Query settings class represents a set of settings that can be used to customize query execution.</p>
+ * <p>Represents a set of settings that can be used to customize query execution.</p>
+ *
+ * <p>This class is not thread-safe. Do not share the same instance across multiple threads. Additionally, the client
+ * will modify the settings during request execution. Always use a separate instance for each request.</p>
  */
 public class QuerySettings {
 

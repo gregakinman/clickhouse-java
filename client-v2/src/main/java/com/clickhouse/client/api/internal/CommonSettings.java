@@ -68,7 +68,7 @@ public class CommonSettings {
     }
 
     /**
-     * Get all settings as an unmodifiable map.
+     * Get raw settings. Returns reference to internal map, so any changes will affect this object.
      *
      * @return all settings
      */

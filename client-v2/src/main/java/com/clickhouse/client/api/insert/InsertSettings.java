@@ -8,6 +8,12 @@ import org.apache.hc.core5.http.HttpHeaders;
 import java.util.Collection;
 import java.util.Map;
 
++/**
+ * <p>Represents a set of settings that can be used to customize insert query execution.</p>
+ *
+ * <p>This class is not thread-safe. Do not share the same instance across multiple threads. Additionally, the client
+ * will modify the settings during request execution. Always use a separate instance for each request.</p>
+ */
 public class InsertSettings {
     private static final int DEFAULT_INPUT_STREAM_BATCH_SIZE = 8196;
 
@@ -54,7 +60,7 @@ public class InsertSettings {
     }
 
     /**
-     * Get all settings as an unmodifiable map.
+     * Get raw settings. Returns reference to internal map, so any changes will affect this object.
      *
      * @return all settings
      */
